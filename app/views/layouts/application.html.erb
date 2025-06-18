@@ -36,5 +36,42 @@
     <main>
       <%= yield %>
     </main>
+
+    <%= render partial: 'components/footer',
+    locals: {
+        indirizzo: [
+            'Quellenhof Luxury',
+            'Resort Passeier',
+            'Via Passiria 47',
+           '39015 San Leonardo in Passiria',
+            'presso Merano',
+            'Italia',
+        ],
+        contatti: [
+            'Tel: +39 0473 645474',
+            'info@quellenhof.it',
+            'www.quellenhof.it/it',
+        ],
+        servizi: [
+            'Immobili del Quellenhof',
+            'Medical Center Quellenhof',
+            'News dal Quellenhof',
+            'Lavorare al Quellenhof',
+            'Immagini',
+            'Webcam',
+        ],
+        informazioni: [
+            'Social media wall',
+            'Sostenibilità',
+            'Negozi',
+            'Compliance',
+        ],
+        recensioni: [
+            '★★★★★',
+            '96% di 100%',
+            'più di 4895 recensioni',
+        ]
+    }
+     %>
   </body>
 </html>

@@ -1,0 +1,94 @@
+<footer class="text-white px-6 py-24" style="background: linear-gradient(90deg, #065F46 0%, #A3E635 100%);">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-8">
+        <!-- Indirizzo -->
+        <div>
+            <h3 class="text-xl font-bold mb-2 ">Indirizzo</h3>
+            <p class="text-white leading-relaxed">
+                <% indirizzo.each do |value| %>
+                    <%= value %><br />
+                <% end %>
+            </p>
+        </div>
+
+        <!-- Contatti -->
+        <div>
+            <h3 class="text-xl font-bold mb-2 ">Contatti</h3>
+            <ul class="text-white space-y-1">
+                <% contatti.each do |value| %>
+                    <li><%= value %></li>
+                <% end %>
+            </ul>
+        </div>
+
+        <!-- Service e novità -->
+        <div>
+            <h3 class="text-xl font-bold mb-2 ">Service e novità</h3>
+            <ul class="text-white space-y-1">
+                <% servizi.each do |value| %>
+                    <li><a href="#" class="hover:underline hover:text-[#A3E635] transition duration-300"><%= value %></a></li>
+                <% end %>
+            </ul>
+        </div>
+
+        <!-- Informazioni -->
+        <div>
+            <h3 class="text-xl font-bold mb-2 ">Informazioni</h3>
+            <ul class="text-white space-y-1">
+                <% informazioni.each do |value| %>
+                    <li><a href="#" class="hover:underline hover:text-[#A3E635] transition duration-300"><%= value %></a></li>
+                <% end %>
+            </ul>
+        </div>
+
+        <!-- Recensioni -->
+        <div>
+            <h3 class="text-xl font-bold mb-2 ">Recensioni</h3>
+            <% recensioni.each_with_index do |(value), index| %>
+                <% if index == 0 %>
+                    <div class="text-[#FACC15] mb-1"><%= value %></div>
+                <% else %>
+                    <p class="text-white text-sm"><%= value %></p>
+                <% end %>
+            <% end %>
+        </div>
+    </div>
+
+    <!-- Icone e link -->
+    <div class="max-w-7xl mx-auto mt-10 border-t border-[#A3E635] pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-white text-sm">
+        <div class="flex flex-wrap items-center gap-4">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="hover:text-[#A3E635] transition duration-300 text-2xl">
+            <img src="/images/prova-esperta/facebook.png" alt="Facebook" class="h-8 w-8 object-contain" />
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="hover:text-[#A3E635] transition duration-300 text-2xl">
+            <img src="/images/prova-esperta/instagram.png" alt="Instagram" class="h-8 w-8 object-contain" />
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" class="hover:text-[#A3E635] transition duration-300 text-2xl">
+            <img src="/images/prova-esperta/youtube.png" alt="YouTube" class="h-8 w-8 object-contain" />
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok" class="hover:text-[#A3E635] transition duration-300 text-2xl">
+            <img src="/images/prova-esperta/tik-tok.png" alt="TikTok" class="h-8 w-8 object-contain" />
+            </a>
+        </div>
+
+        <div class="text-center md:text-right">
+            <p class="mb-1">© 2025 Dream Travels | PartIVA: IT0067910213</p>
+            <p class="space-x-3">
+                <a href="#" class="hover:underline hover:text-[#A3E635] transition duration-300">Note legali</a>
+                <a href="#" class="hover:underline hover:text-[#A3E635] transition duration-300">Privacy policy</a>
+                <a href="#" class="hover:underline hover:text-[#A3E635] transition duration-300">Mappa del sito</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="mt-6 text-center text-white text-sm">
+        <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+            <span>Partner ▾</span>
+            <span>Riconoscimenti ▾</span>
+            <span>Pagine interessanti ▾</span>
+            <div class="mt-2 md:mt-0 flex items-center gap-1">
+                <span>created by zocca</span>
+            </div>
+        </div>
+    </div>
+</footer>

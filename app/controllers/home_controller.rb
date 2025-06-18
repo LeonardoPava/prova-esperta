@@ -5,4 +5,10 @@ class HomeController < ApplicationController
     end
     def argentina
     end
+    def peru
+    end
+    def colombia
+    end
+    def cile
+    end
 end

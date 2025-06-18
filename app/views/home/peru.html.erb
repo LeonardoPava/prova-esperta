@@ -1,0 +1,77 @@
+
+    
+<%= render partial: 'components/peru/home3', 
+
+    locals: {
+    title: "ARRIVIAMO IN PERU'!",
+    image_url: "/images/prova-esperta/perumain.jpg",
+    image_alt: "Brasile",
+    days: [
+    {
+        day: "Giorno 1",
+        title: "Arrivo a Cusco",
+        subtitle: "Acclimatamento e sistemazione accessibile",
+        content: "Arrivo a Cusco la sera prima per acclimatarsi all’altitudine. Per chi ha disabilità motorie, è importante prenotare un transfer privato accessibile dall’aeroporto. Pernottamento consigliato al Sonesta Hotel Cusco (80-120 €/notte, camere accessibili) oppure Ibis Cusco (50-80 €/notte, alcune camere adattate, da verificare disponibilità)."
+    },
+    {
+        day: "Giorno 2",
+        title: "Valle Sacra: Pisac e Ollantaytambo",
+        subtitle: "Tour accessibile nella Valle Sacra",
+        content: "Partenza verso la Valle Sacra per visitare Pisac e Ollantaytambo. Si consiglia un tour accessibile con guida privata tramite agenzie specializzate. Il mercato di Pisac è facilmente visitabile, mentre l’area archeologica ha limitazioni per sedie a rotelle. Ollantaytambo presenta barriere architettoniche, ma il villaggio e il mercato sono accessibili. Pernottamento suggerito al Sonesta Posadas del Inca Yucay (100-130 €/notte, ambienti accessibili e vista sulla valle)."
+    },
+    {
+        day: "Giorno 3",
+        title: "Da Cusco a Puno e Lago Titicaca",
+        subtitle: "Volo e visita accessibile al lago",
+        content: "Volo da Cusco a Juliaca (circa 1 ora), poi transfer accessibile fino a Puno (45 minuti). Escursione in barca accessibile sul Lago Titicaca e visita alle isole galleggianti degli Uros con operatori specializzati. Pernottamento consigliato al Casa Andina Premium Puno (100-140 €/notte, camere adattate e vista lago)."
+    },
+    {
+        day: "Giorno 4",
+        title: "Da Puno a Lima",
+        subtitle: "Visita accessibile della capitale",
+        content: "Volo da Juliaca a Lima (1h30). All’arrivo, prenotare trasporto accessibile. Da visitare: centro storico con Plaza Mayor e Cattedrale, quartiere Miraflores con vista mare, Museo Larco (altamente accessibile). Pernottamento consigliato: Hotel José Antonio (90-120 €/notte) o Courtyard by Marriott Miraflores (120-160 €/notte), entrambi completamente accessibili."
+    },
+    {
+        day: "Giorno 5",
+        title: "Trasferimento in Colombia",
+        subtitle: "Volo accessibile da Lima a Bogotá",
+        content: "Volo da Lima a Bogotá (Colombia), costo stimato 60-100 € a tratta. Compagnie come Avianca e LATAM offrono assistenza per persone con disabilità (da segnalare in fase di prenotazione)."
+    }
+    ]
+} 
+
+%>
+
+                <%= render partial: 'components/peru/puno', locals: {
+                    title: "Itinerario per",
+                    subtitle: "Ora con questo itinerario aggiuntivo, potrai scoprire le meraviglie del Puno, una regione ricca di cultura e natura. Il costo minimo equivale a 100€ e il massimo a 200€.",
+                    giorni: [
+                        {
+                            title: "Puno e la Virgen de la Candelaria",
+                            description: "Giorno 1: Visitate la città di Puno, preferibilmente durante la Virgen de la Candelaria, una celebrazione che unisce tradizioni cristiane e folklore locale. Da non perdere la Basilica Catedral de Puno, fulcro del folklore peruviano.",
+                            image_url: "images/prova-esperta/peru1.jpg",
+                            image_alt: "Puno e Virgen de la Candelaria"
+                        },
+                        {
+                            title: "Lago Titicaca",
+                            description: "Giorno 2: Dedicate la giornata al Lago Titicaca, come suggerito nell’itinerario principale, per vivere l’esperienza delle isole galleggianti e delle tradizioni locali.",
+                            image_url: "images/prova-esperta/peru2.jpg",
+                            image_alt: "Lago Titicaca"
+                        },
+                        {
+                            title: "Complesso Archeologico di Sillustani",
+                            description: "Giorno 3: Visitate il Complesso Archeologico di Sillustani, una delle necropoli più importanti al mondo. Si consiglia una guida locale per scoprire la cultura Colla.",
+                            image_url: "images/prova-esperta/peru3.jpg",
+                            image_alt: "Sillustani"
+                        },
+                        {
+                            title: "Bosco di pietra di Macusani",
+                            description: "Giorno 4: Escursione al Bosco di pietra di Macusani, a 120 km da Puno, famoso per le sue formazioni rocciose uniche. Partite presto per godervi il pomeriggio tra paesaggi mozzafiato, ideali per una passeggiata con guida locale.",
+                            image_url: "images/prova-esperta/peru4.jpg",
+                            image_alt: "Bosco di pietra di Macusani"
+                        }     
+                        
+                        ]
+                } %>
+
+

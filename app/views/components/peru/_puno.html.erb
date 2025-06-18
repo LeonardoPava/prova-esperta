@@ -3,8 +3,8 @@
     <div class="text-center mb-10 relative">
         <h1 class="text-5xl md:text-6xl font-extrabold text-white">
             <%= title.split('Carnevale di Rio!').first %>
-            <span class="font-black tracking-tight bg-gradient-to-r from-sky-400 via-white to-blue-700 bg-clip-text text-transparent">
-                Gauchesca!
+            <span class="font-black tracking-tight text-black drop-shadow-[0_2px_8px_rgba(255,255,255,0.9)]">
+                scoprire al meglio le meraviglie del Puno!
             </span>
         </h1>
         <p class="mt-4 text-lg text-white font-semibold">
@@ -16,7 +16,7 @@
         <div class="flex flex-col md:flex-row items-center rounded-lg overflow-hidden <%= i == 0 ? 'mt-10' : 'mt-16' %>">
             <% if i.even? %>
                 <div class="md:w-1/2 p-6">
-                    <h2 class="text-4xl font-bold mb-2 bg-gradient-to-r from-sky-400 via-white to-blue-700 bg-clip-text text-transparent">
+                    <h2 class="text-4xl font-bold mb-2 text-black drop-shadow-[0_2px_8px_rgba(255,255,255,0.9)]">
                         <%= giorno[:title] %>
                     </h2>
                     <p class="text-white mb-4 text-xl">
@@ -31,7 +31,7 @@
                     <img src="<%= giorno[:image_url] %>" alt="<%= giorno[:image_alt] %>" class="w-full h-full object-cover rounded-2xl">
                 </div>
                 <div class="md:w-1/2 p-6">
-                    <h2 class="text-4xl font-bold mb-2 bg-gradient-to-r from-sky-400 via-white to-blue-700 bg-clip-text text-transparent">
+                    <h2 class="text-4xl font-bold mb-2 text-black drop-shadow-[0_2px_8px_rgba(255,255,255,0.9)]">
                         <%= giorno[:title] %>
                     </h2>
                     <p class="text-white mb-4 text-xl">
@@ -41,4 +41,18 @@
             <% end %>
         </div>
     <% end %>
+
+    
+</section>
+
+<section class="py-16 px-4 md:px-8 max-w-7xl mx-auto mb-10">
+    <!-- Titolo e descrizione -->
+    <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-extrabold text-black drop-shadow-[0_2px_8px_rgba(255,255,255,0.9)] mb-5">In caso di sciopero dei mezzi:</h2>
+        <h2 class="text-2xl md:text-2xl font-semibold text-white">Dato che accade spesso in Perù, se dovesse esserci uno sciopero dei mezzi il secondo, non vi preoccupate, ci impegneremo personalmente per fare in modo che la vostra visita non venga rovinata.
+        Il secondo giorno, dato che la visita a Puno è purtroppo fuori portata vi consigliamo un tour virtuale di esso, se possibile con una guida specializzata, più immagini, video o documentari, il tutto ovviamente organizzato da noi.
+        Il terzo giorno invece vi consigliamo un laboratorio di cucina peruviana locale, se le distanze lo permettono. In caso contrario noi contatteremo l’hotel o ristoranti vicini per vedere se c’è la possibilità di altre attività disponibili.
+        </h2>
+    </div>
+
 </section>
