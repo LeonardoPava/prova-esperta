@@ -15,15 +15,41 @@
               <%= render partial: 'components/hero',
                             locals: {
                                 titolo: 'SCOPRI CON NOI LE MERAVIGLIE DEL SUD AMERICA',
-                                sottotitolo: 'Vieni ad esplorare le bellezze naturali e culturali del Sud America. Offriamo esperienze uniche e indimenticabili per ogni viaggiatoree adatte a TUTTI.',
+                                sottotitolo: 'Vieni ad esplorare le bellezze naturali e culturali del Sud America. Offriamo esperienze uniche e indimenticabili per ogni viaggiatore adatte a TUTTI.',
                                 img_src: '/images/prova-esperta/hero.jpg',
-                                bottone_primario: 'Scarica per Windows',
-                                bottone_secondario: 'Apri Discord nel tuo browser',
-                                logo_src: '/images/discord/Logo.png',
-                                logo_alt: 'Logo Discord',
-                                browser_url: 'https://discord.com',
                             }
                 %>
+
+                <%= render partial: 'components/prezzi', locals: {
+                  title: 'Le nostre opzioni di viaggio',
+                  subtitle: 'Ricordate che tutte e 3 le opzioni sono adattate a viaggiatori con disabilità motorie',
+                  destinations: [
+                    {
+                      immagineprezzi: '/images/prova-esperta/prezzi1.jpg',
+                      alt: 'Hawaii',
+                      name: 'Opzione Economica',
+                      description: 'Opzione Economica ma comunque con i migliori servizi e avventure',
+                      duration: '	22 giorni',
+                      price: '2.500 – 3.800 €'
+                    },
+                    {
+                      immagineprezzi: '/images/prova-esperta/prezzi2.jpg',
+                      alt: 'Giappone',
+                      name: 'Opzione Intermedia',
+                      description: 'Opzione Intermedia con servizi di alta qualità e comfort, con tante avventure',
+                      duration: '	22 giorni',
+                      price: '3.050 – 4.650 €'
+                    },
+                    {
+                      immagineprezzi: '/images/prova-esperta/prezzi3.jpg',
+                      alt: 'Italia',
+                      name: 'Opzione Costosa',
+                      description: 'Opzione Costosa con servizi di lusso e comfort ad alto livello e molte avventure anche qui',
+                      duration: '	22 giorni',
+                      price: '4.150 – 5.870 €'
+                    }
+                  ]
+                } %>
 </div>
             
 
