@@ -2,23 +2,43 @@
     <!-- Titolo -->
     <div class="text-center mb-10 relative">
         <h1 class="text-5xl md:text-6xl font-extrabold text-white">
-            Itinerario del
-            <span class="font-black tracking-tight bg-gradient-to-r from-green-500 via-yellow-400 to-blue-600 bg-clip-text text-transparent">Carnevale di Rio!</span>
+            <%= title.split('Carnevale di Rio!').first %>
+            <span class="font-black tracking-tight bg-gradient-to-r from-green-500 via-yellow-400 to-blue-600 bg-clip-text text-transparent">
+                Carnevale di Rio!
+            </span>
         </h1>
         <p class="mt-4 text-lg text-white font-semibold">
-            Questo itinerario è aggiuntivo al costo totale ed è per i veri appassionati del Carnevale di Rio, che vogliono vivere un'esperienza unica e indimenticabile. Il costo minimo equivale a 565 € e il massimo a 1160 €.
+            <%= subtitle %>
         </p>
     </div>
 
-    <div class="flex flex-col md:flex-row items-center rounded-lg overflow-hidden">
-        <div class="md:w-1/2 p-6">
-            <h2 class="text-4xl font-bold mb-2  bg-gradient-to-r from-green-500 via-yellow-400 to-blue-600 bg-clip-text text-transparent">Titolo del Volantino</h2>
-            <p class="text-white mb-4 text-xl">
-                Questo è uno spazio dedicato alla descrizione del volantino, dove puoi inserire informazioni, dettagli e inviti all’azione per i tuoi utenti.
-            </p>
+    <% giorni.each_with_index do |giorno, i| %>
+        <div class="flex flex-col md:flex-row items-center rounded-lg overflow-hidden <%= i == 0 ? 'mt-10' : 'mt-16' %>">
+            <% if i.even? %>
+                <div class="md:w-1/2 p-6">
+                    <h2 class="text-4xl font-bold mb-2 bg-gradient-to-r from-green-500 via-yellow-400 to-blue-600 bg-clip-text text-transparent">
+                        <%= giorno[:title] %>
+                    </h2>
+                    <p class="text-white mb-4 text-xl">
+                        <%= giorno[:description] %>
+                    </p>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="<%= giorno[:image_url] %>" alt="<%= giorno[:image_alt] %>" class="w-full h-full object-cover rounded-2xl">
+                </div>
+            <% else %>
+                <div class="md:w-1/2 mb-6 md:mb-0">
+                    <img src="<%= giorno[:image_url] %>" alt="<%= giorno[:image_alt] %>" class="w-full h-full object-cover rounded-2xl">
+                </div>
+                <div class="md:w-1/2 p-6">
+                    <h2 class="text-4xl font-bold mb-2 bg-gradient-to-r from-blue-600 via-yellow-400 to-green-500 bg-clip-text text-transparent">
+                        <%= giorno[:title] %>
+                    </h2>
+                    <p class="text-white mb-4 text-xl">
+                        <%= giorno[:description] %>
+                    </p>
+                </div>
+            <% end %>
         </div>
-        <div class="md:w-1/2">
-            <img src="images/prova-esperta/carnevale1.jpg" alt="Immagine Volantino" class="w-full h-full object-cover rounded-2xl">
-        </div>
-    </div>
+    <% end %>
 </section>

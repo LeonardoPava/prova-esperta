@@ -25,7 +25,15 @@
   </head>
 
   <body class="flex flex-col min-h-screen mt-10" style="background: linear-gradient(90deg, #065F46 0%, #A3E635 100%);">
-    <main >
+   <%= render partial: 'components/navbar',
+              locals: {
+                navbarlogo: '/images/prova-esperta/turistichelogo.png',
+                navbarlink1: 'Home',
+                navbarlink3: 'Chi Siamo',
+                navbarlink4: 'Contattaci',
+              }
+              %>
+    <main>
       <%= yield %>
     </main>
   </body>

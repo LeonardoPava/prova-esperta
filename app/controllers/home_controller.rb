@@ -3,4 +3,6 @@ class HomeController < ApplicationController
     end
     def brasile
     end
+    def argentina
+    end
 end

@@ -1,11 +1,4 @@
- <%= render partial: 'components/navbar',
-              locals: {
-                navbarlogo: '/images/prova-esperta/turistichelogo.png',
-                navbarlink1: 'Home',
-                navbarlink3: 'Chi Siamo',
-                navbarlink4: 'Contattaci',
-              }
-              %>
+
     
 <%= render partial: 'components/brasile/home', 
 
@@ -55,13 +48,41 @@
 
 %>
 
-<%= render partial: 'components/brasile/carnevale',
-                            locals: {
-                volantino: [
-                    { image: '/images/uniero/volantino1.jpg', title: '📣 SPECIALE CHROMEBOOK', description: 'Fino al 18 maggio' },
-                    { image: '/images/uniero/volantino2.jpg', title: '📰 VOLANTINO', description: 'Fino al 18 maggio'},
-                ],
-               }
-                %>
+                <%= render partial: 'components/brasile/carnevale', locals: {
+                    title: "Itinerario del Carnevale di Rio!",
+                    subtitle: "Questo itinerario aggiuntivo ti guida tra le esperienze più autentiche e spettacolari del Carnevale di Rio, dal Sambódromo alle spiagge, per vivere ogni giorno un’emozione diversa. Il costo minimo equivale a 565 € e il massimo a 1160 €.",
+                    giorni: [
+                        {
+                            title: "Sfilata al Sambódromo",
+                            description: "Giorno 1: Vivi il momento più atteso del Carnevale: la sfilata delle scuole di samba nel celebre Sambódromo, tra coreografie spettacolari e costumi straordinari. Puoi scegliere tra posti sulle gradinate (30-60€), pacchetti VIP nei camarote (da 200€), oppure sfilare tu stesso acquistando un costume (300-600€) e partecipando alla parata!",
+                            image_url: "images/prova-esperta/carnevale1.jpg",
+                            image_alt: "Sfilata Sambódromo"
+                        },
+                        {
+                            title: "Blocos de Rua",
+                            description: "Giorno 2: Immergiti nel cuore del Carnevale con le feste di strada gratuite: oltre 500 cortei musicali animano la città! Tra i più famosi: Cordão do Bola Preta, Bloco da Preta e Céu na Terra. Partecipare è gratis, ma per vivere l’atmosfera acquista una birra o una caipirinha nei chioschi (2-4€).",
+                            image_url: "images/prova-esperta/carnevale2.webp",
+                            image_alt: "Blocos de Rua"
+                        },
+                        {
+                            title: "Baile do Copacabana Palace",
+                            description: "Giorno 3: Per chi cerca un’esperienza esclusiva, il Baile do Copacabana Palace è una notte di lusso con artisti famosi e atmosfera da film. I biglietti partono da 500€, ma è un evento indimenticabile per veri appassionati.",
+                            image_url: "images/prova-esperta/carnevale3.jpg",
+                            image_alt: "Baile Copacabana Palace"
+                        },
+                        {
+                            title: "Visita alla Cidade do Samba",
+                            description: "Giorno 4: Scopri cosa c’è dietro le quinte del Carnevale visitando la Cidade do Samba: qui nascono costumi e carri allegorici. I tour guidati (15-20€) mostrano il lavoro delle scuole di samba e spesso includono una lezione con ballerini professionisti.",
+                            image_url: "images/prova-esperta/carnevale4.jpeg",
+                            image_alt: "Cidade do Samba"
+                        },
+                        {
+                            title: "Relax e Panorami di Rio",
+                            description: "Giorno 5: Dopo l’intensità del Carnevale, rilassati sulle spiagge di Copacabana, Ipanema o Leblon con una fresca acqua di cocco (1,50-2,50€). Per una vista spettacolare, sali al Cristo Redentore (15-20€) o al Pão de Açúcar (circa 30€).",
+                            image_url: "images/prova-esperta/carnevale5.jpg",
+                            image_alt: "Spiagge di Rio"
+                        }
+                    ]
+                } %>
 
 

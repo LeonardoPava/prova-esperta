@@ -1,0 +1,63 @@
+
+    
+<%= render partial: 'components/argentina/home2', 
+
+    locals: {
+    title: "SI CONTINUA CON L'ARGENTINA!",
+    image_url: "/images/prova-esperta/argentina.png",
+    image_alt: "Brasile",
+    days: [
+    {
+        day: "Giorno 1",
+        title: "Arrivo a Buenos Aires",
+        subtitle: "Benvenuti in Argentina!",
+        content: "Atterraggio a Buenos Aires e sistemazione in hotel. Tempo libero per una prima passeggiata nei quartieri di San Telmo, La Boca, Palermo o Recoleta, tutti esplorabili gratuitamente. Consigliata anche una visita al Parco della Memoria."
+    },
+    {
+        day: "Giorno 2",
+        title: "Scoperta di Buenos Aires",
+        subtitle: "Cultura e tradizione",
+        content: "Visita al Teatro Colón (ingresso circa 3€) e passeggiata nei pressi del Parco della Memoria. In serata, possibilità di partecipare a una cena tipica asado o a una serata di tango per immergersi nell’atmosfera argentina."
+    },
+    {
+        day: "Giorno 3",
+        title: "Soggiorno a Buenos Aires",
+        subtitle: "Dove dormire",
+        content: "Sistemazione a scelta tra: Alvear Palace Hotel (300-500€/notte, lusso a La Recoleta), Home Hotel (150-250€/notte, boutique a Palermo con piscina), Ibis Styles Buenos Aires Florida (50-80€/notte, centrale e pratico)."
+    },
+    {
+        day: "Giorno 4",
+        title: "Trasporto verso il Perù",
+        subtitle: "Prossima tappa: Cusco",
+        content: "Trasferimento in aeroporto e volo per Cusco, Perù. Consigliati siti come Skyscanner, Google Flights o Momondo per trovare le migliori offerte (costo stimato: 80-150€)."
+    }
+    ]
+} 
+
+%>
+
+                <%= render partial: 'components/argentina/gauchesca', locals: {
+                    title: "Itinerario per il",
+                    subtitle: "Questo itinerario aggiuntivo ti guida tra le esperienze più autentiche e spettacolari dell'Argentina, dalle meraviglie naturali alle tradizioni locali. Il costo minimo equivale a 100€ e il massimo a 140€.",
+                    giorni: [
+                        {
+                            title: "Buenos Aires e il Parco di Teimaken",
+                            description: "Giorno 1: Si parte dal cuore dell’Argentina, Buenos Aires, visitando quartieri iconici come San Telmo, Recoleta, Palermo e La Boca. Tra le attrazioni consigliate c’è il Parco di Teimaken (100-140€), un’area di oltre 178 acri con numerose specie animali, punti ristoro e percorsi accessibili.",
+                            image_url: "images/prova-esperta/argentina1.jpg",
+                            image_alt: "Buenos Aires e Parco di Teimaken"
+                        },
+                        {
+                            title: "Parco Nazionale di Iguazù",
+                            description: "Giorno 2: Visita al Parco Nazionale di Iguazù (gratuito). Anche se non è possibile vedere le cascate in barca, il parco è completamente accessibile. Si possono utilizzare golf cart elettrici con rampe e accompagnamento di uno staff per garantire sicurezza e assistenza durante la visita.",
+                            image_url: "images/prova-esperta/argentina2.jpg",
+                            image_alt: "Parco Nazionale di Iguazù"
+                        },
+                        {
+                            title: "Le Pampa e Santa Rosa",
+                            description: "Giorno 3: Esplora le Pampa argentine, concentrandosi sulla capitale Santa Rosa. Tra le attrazioni accessibili: Estancia La Malvina e Mirador con giardini e sentieri ampi, il Parque don Tomàs ideale per picnic e relax nella natura, e la Feria Franca, mercato locale di prodotti tipici. Per la storia, visita il museo Guachesco Ricardo Guildares (gratuito) a San Antonio de Areco, con botteghe e tradizioni locali.",
+                            image_url: "images/prova-esperta/argentina3.jpg",
+                            image_alt: "Le Pampa e Santa Rosa"
+                        }      ]
+                } %>
+
+
