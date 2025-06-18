@@ -1,7 +1,6 @@
 
 
 
-<div>
 
      <%= render partial: 'components/navbar',
               locals: {
@@ -50,7 +49,18 @@
                     }
                   ]
                 } %>
-</div>
+
+                 <%= render partial: 'components/mete',
+                locals: {
+                    servizi: [
+                        { image: '/images/prova-esperta/bandierabrasile.webp', },
+                        { image: '/images/uniero/express-delivery.png', },
+                        { image: '/images/uniero/tools.png', },
+                        { image: '/images/uniero/euro-sign.png', },
+                        { image: '/images/uniero/medal.png',},
+                    ]
+                }
+                 %>
             
 
          
