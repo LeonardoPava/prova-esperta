@@ -49,6 +49,62 @@
                     ]
                 }
                  %>
+
+                <%= render partial: 'components/review', locals: {
+                  title: 'Cosa dicono i nostri clienti',
+                  reviews: [
+                    {
+                      title: 'Viaggio indimenticabile!',
+                      text: 'Grazie a Dreams Travel ho vissuto la vacanza dei miei sogni alle Maldive. Organizzazione perfetta e staff sempre disponibile!',
+                      stars: 5,
+                      bg_color: '#065F46',
+                      text_color: 'white',
+                      badge_bg: '#A3E635',
+                      badge_text: 'white',
+                      author: 'Martina R.'
+                    },
+                    {
+                      title: 'Professionalità e cortesia',
+                      text: 'Agenzia super consigliata! Hanno curato ogni dettaglio del nostro viaggio di nozze in Giappone. Torneremo sicuramente!',
+                      stars: 5,
+                      bg_color: '#A3E635',
+                      text_color: '#065F46',
+                      badge_bg: 'white',
+                      badge_text: '#065F46',
+                      author: 'Luca e Sara'
+                    },
+                    {
+                      title: 'Esperienza top!',
+                      text: 'Ho prenotato un tour in Islanda con Dreams Travel: paesaggi mozzafiato e organizzazione impeccabile. Grazie di cuore!',
+                      stars: 5,
+                      bg_color: '#065F46',
+                      text_color: 'white',
+                      badge_bg: '#A3E635',
+                      badge_text: 'white',
+                      author: 'Giovanni P.'
+                    },
+                    {
+                      title: 'Vacanza perfetta in famiglia',
+                      text: 'Siamo tornati da poco da una splendida vacanza in Grecia. Dreams Travel ha pensato a tutto, anche alle esigenze dei bambini!',
+                      stars: 5,
+                      bg_color: '#A3E635',
+                      text_color: '#065F46',
+                      badge_bg: 'white',
+                      badge_text: '#065F46',
+                      author: 'Famiglia Bianchi'
+                    },
+                    {
+                      title: 'Consigliatissimi!',
+                      text: 'Personale gentile e sempre pronto a rispondere a ogni domanda. Il nostro viaggio a New York è stato organizzato alla perfezione.',
+                      stars: 5,
+                      bg_color: '#065F46',
+                      text_color: 'white',
+                      badge_bg: '#A3E635',
+                      badge_text: 'white',
+                      author: 'Alessandra V.'
+                    }
+                  ]
+                } %>
             
 
          

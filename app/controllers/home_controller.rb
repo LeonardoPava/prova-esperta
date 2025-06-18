@@ -11,4 +11,8 @@ class HomeController < ApplicationController
     end
     def cile
     end
+    def chisiamo
+    end
+    def contattaci
+    end 
 end

@@ -5,5 +5,7 @@ Rails.application.routes.draw do
    get '/peru', to:'home#peru'
    get '/colombia', to:'home#colombia'
    get '/cile', to:'home#cile'
+   get '/chisiamo', to:'home#chisiamo'
+   get '/contattaci', to:'home#contattaci'
   root 'home#index'
 end
