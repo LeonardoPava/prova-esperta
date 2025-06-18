@@ -6,5 +6,62 @@
                 navbarlink4: 'Contattaci',
               }
               %>
+    
+<%= render partial: 'components/brasile/home', 
 
-<%= render partial: 'components/brasile/home'%>
+    locals: {
+    title: "INIZIAMO CON IL BRASILE!",
+    image_url: "/images/prova-esperta/brasile1.jpg",
+    image_alt: "Brasile",
+    days: [
+    {
+        day: "Giorno 1",
+        title: "Arrivo a Rio de Janeiro",
+        subtitle: "Benvenuti in Brasile!",
+        content: "Atterraggio a Rio de Janeiro, accoglienza in aeroporto e trasferimento in hotel. Tempo libero per rilassarsi o una prima passeggiata sulla spiaggia di Copacabana. Prezzo: €120 a persona."
+        },
+        {
+        day: "Giorno 2",
+        title: "Tour di Rio de Janeiro",
+        subtitle: "Cristo Redentore e Pan di Zucchero",
+        content: "Visita guidata al Cristo Redentore, una delle sette meraviglie del mondo moderno, e salita in funivia al Pan di Zucchero per una vista mozzafiato sulla città. Pomeriggio libero per esplorare Ipanema. Prezzo: €150 a persona."
+        },
+        {
+        day: "Giorno 3",
+        title: "Escursione a Tijuca e Santa Teresa",
+        subtitle: "Natura e cultura",
+        content: "Passeggiata nella foresta di Tijuca, il polmone verde di Rio, e visita al quartiere artistico di Santa Teresa, famoso per le sue stradine acciottolate e le case colorate. Prezzo: €90 a persona."
+        },
+        {
+        day: "Giorno 4",
+        title: "Volo per Foz do Iguaçu",
+        subtitle: "Le cascate più spettacolari",
+        content: "Trasferimento in aeroporto e volo per Foz do Iguaçu. Nel pomeriggio, prima visita alle cascate dal lato brasiliano, con panorami spettacolari. Prezzo: €180 a persona."
+        },
+        {
+        day: "Giorno 5",
+        title: "Cascate di Iguaçu lato argentino",
+        subtitle: "Avventura nella natura",
+        content: "Intera giornata dedicata all’esplorazione delle cascate dal lato argentino, tra passerelle e sentieri immersi nella foresta. Prezzo: €160 a persona."
+        },
+        {
+        day: "Giorno 6",
+        title: "Prossima tappa: Argentina",
+        subtitle: "Il viaggio continua",
+        content: "Trasferimento e preparazione per la partenza verso l’Argentina. Prezzo: €100 a persona."
+        }
+    ]
+} 
+
+%>
+
+<%= render partial: 'components/brasile/carnevale',
+                            locals: {
+                volantino: [
+                    { image: '/images/uniero/volantino1.jpg', title: '📣 SPECIALE CHROMEBOOK', description: 'Fino al 18 maggio' },
+                    { image: '/images/uniero/volantino2.jpg', title: '📰 VOLANTINO', description: 'Fino al 18 maggio'},
+                ],
+               }
+                %>
+
+
